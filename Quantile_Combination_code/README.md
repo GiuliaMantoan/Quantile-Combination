@@ -35,8 +35,7 @@ example
 ##  If you use this software in your research, please cite the paper below.
 
 authors:
-  - family-names: Mantoan
-    given-names: Giulia
+  - Mantoan Giulia
     affiliation: "Bank of England"
 
 references:
